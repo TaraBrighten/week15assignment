@@ -1,0 +1,17 @@
+{
+	"employeeId": "001",
+	"employeeFirstName": "Jane",
+	"employeeLastName": "Smith",
+	"employeePhone": "480-700-7000",
+	"employeeJobTitle": "General Manager"
+}
+
+{
+
+	"petStoreName": "Floof & Poof",
+	"petStoreAddress": "7000 W 105th Ave", 
+	"petStoreCity": "Surprise",
+	"petStoreState": "AZ",
+	"petStoreZip": "85300",
+	"petStorePhone": "623-555-5555"
+}
